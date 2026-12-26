@@ -6,6 +6,8 @@ An independent Cheetoz portfolio concept by **Mohammad Borji**. The redesign hig
 
 [Original V1 repository](https://github.com/MohammadBorji83/Landing-Page-Cheetoz) · [Original V1 demo](https://landing-page-cheetoz.vercel.app/)
 
+**[Live demo — V2 (Persian)](https://cheetoz-next-v2.vercel.app/) · [English version](https://cheetoz-next-v2.vercel.app/en/)**
+
 ## Preview
 
 ### Persian desktop (RTL)
